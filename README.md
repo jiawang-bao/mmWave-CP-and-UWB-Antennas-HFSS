@@ -1,5 +1,7 @@
 # Millimeter-Wave Antennas and Arrays
 
+> **Noncommercial use only.** Credit Jiawang Li and [cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+
 Explore **eight Ansys HFSS projects** from four papers on circularly polarized (CP) and ultrawideband (UWB) antennas. The first two studies pair a single element with a 4 × 4 array. The UWB studies cover a hybrid-mode element and a triple-mode PCB array.
 
 [Download all eight projects, four guides and seven drawings](https://github.com/jiawang-bao/mmWave-CP-and-UWB-Antennas-HFSS/archive/refs/heads/main.zip)
@@ -39,7 +41,11 @@ A 16-way microstrip divider feeds the 4 × 4 array on a 30 × 45 mm board. The m
 
 ## Publications
 
-- [Millimeter Wave Broadband Circularly Polarized Antenna and Array with Stacked Structure](https://doi.org/10.1109/IWS52775.2021.9499712) · IEEE IWS, 2021
-- [Broadband Circularly Polarized Magnetoelectric Dipole Antenna and Array for K-Band and Ka-Band Satellite Communications](https://doi.org/10.1109/TAP.2022.3140507) · IEEE TAP, 2022
-- [Millimeter-Wave Ultrawideband Antenna With Hybrid-Mode Resonance Including Microstrip Line, Slot, Patches, and Quasi-Monopole Modes](https://doi.org/10.1109/LAWP.2024.3361902) · IEEE AWPL, 2024
-- [Low-Profile UWB Millimeter-Wave Antenna Array Under Triple Resonant Modes Based on PCB Technology](https://doi.org/10.1109/TCPMT.2024.3355364) · IEEE TCPMT, 2024
+Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+
+| Project or design | Required paper |
+| --- | --- |
+| `cavity_antenna_unit.aedt`, `cavity_antenna_unit_array_0.aedt` and `cavity_antenna_unit_array_30.aedt` | [Millimeter Wave Broadband Circularly Polarized Antenna and Array with Stacked Structure](https://doi.org/10.1109/IWS52775.2021.9499712) · IEEE IWS, 2021 |
+| `ME_Dipole_Element.aedt`, `ME_Dipole_Element_Coax.aedt` and `ME_Dipole_Array_4x4.aedt` | [Broadband Circularly Polarized Magnetoelectric Dipole Antenna and Array for K-Band and Ka-Band Satellite Communications](https://doi.org/10.1109/TAP.2022.3140507) · IEEE TAP, 2022 |
+| `uwb_hybrid_mode_antenna.aedt` | [Millimeter-Wave Ultrawideband Antenna With Hybrid-Mode Resonance Including Microstrip Line, Slot, Patches, and Quasi-Monopole Modes](https://doi.org/10.1109/LAWP.2024.3361902) · IEEE AWPL, 2024 |
+| `UWB_Array_4x4.aedt` | [Low-Profile UWB Millimeter-Wave Antenna Array Under Triple Resonant Modes Based on PCB Technology](https://doi.org/10.1109/TCPMT.2024.3355364) · IEEE TCPMT, 2024 |

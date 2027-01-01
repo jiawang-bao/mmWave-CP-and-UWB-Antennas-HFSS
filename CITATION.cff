@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: Cite the paper for each design used. The README maps the files to the references below. A citation to the collection alone is insufficient.
+title: Millimeter-Wave Antennas and Arrays
+authors:
+- family-names: Li
+  given-names: Jiawang
+url: https://github.com/jiawang-bao/mmWave-CP-and-UWB-Antennas-HFSS
+license-url: https://github.com/jiawang-bao/mmWave-CP-and-UWB-Antennas-HFSS/blob/main/LICENSE.md
+references:
+- type: conference-paper
+  authors:
+  - family-names: Li
+    given-names: Jia Wang
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Ma
+    given-names: Zhi Hui
+  - family-names: Hong
+    given-names: Wei
+  title: Millimeter Wave Broadband Circularly Polarized Antenna and Array with Stacked Structure
+  year: 2021
+  doi: 10.1109/IWS52775.2021.9499712
+  collection-title: 2021 IEEE MTT-S International Wireless Symposium (IWS)
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Kong
+    given-names: Weiyang
+  - family-names: Hong
+    given-names: Wei
+  title: Broadband Circularly Polarized Magnetoelectric Dipole Antenna and Array for K-Band and Ka-Band Satellite Communications
+  year: 2022
+  doi: 10.1109/TAP.2022.3140507
+  journal: IEEE Transactions on Antennas and Propagation
+  volume: 70
+  issue: 7
+  start: 5907
+  end: 5912
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Zhu
+    given-names: Yuanwei
+  - family-names: Shi
+    given-names: Yitong
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Hong
+    given-names: Wei
+  title: Millimeter-Wave Ultrawideband Antenna With Hybrid-Mode Resonance Including Microstrip Line, Slot, Patches, and Quasi-Monopole Modes
+  year: 2024
+  doi: 10.1109/LAWP.2024.3361902
+  journal: IEEE Antennas and Wireless Propagation Letters
+  volume: 23
+  issue: 5
+  start: 1533
+  end: 1537
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Zhu
+    given-names: Yuanwei
+  - family-names: Liu
+    given-names: Huimin
+  - family-names: Hong
+    given-names: Wei
+  title: Low-Profile UWB Millimeter-Wave Antenna Array Under Triple Resonant Modes Based on PCB Technology
+  year: 2024
+  doi: 10.1109/TCPMT.2024.3355364
+  journal: IEEE Transactions on Components, Packaging and Manufacturing Technology
+  volume: 14
+  issue: 3
+  start: 445
+  end: 452
