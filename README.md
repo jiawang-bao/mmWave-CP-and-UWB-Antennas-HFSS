@@ -1,6 +1,8 @@
 # Millimeter-Wave Antennas and Arrays
 
-> **Noncommercial use only.** [Cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-E97826)](LICENSE.md) [![Citation guide](https://img.shields.io/badge/Citation-Papers-1674B8)](#publications)
+
+For noncommercial use only. Please cite the [paper for each design you use](#publications).
 
 Explore **eight Ansys HFSS projects** from four papers on circularly polarized (CP) and ultrawideband (UWB) antennas. The first two studies pair a single element with a 4 × 4 array. The UWB studies cover a hybrid-mode element and a triple-mode PCB array.
 
@@ -41,9 +43,9 @@ A 16-way microstrip divider feeds the 4 × 4 array on a 30 × 45 mm board. The m
 
 ## Publications
 
-Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+Please cite the paper associated with each model, guide or drawing you use, including when you report simulation results. The [citation file](CITATION.cff) includes full author lists and publication details.
 
-| Project or design | Required paper |
+| Project or design | Corresponding paper |
 | --- | --- |
 | `cavity_antenna_unit.aedt`, `cavity_antenna_unit_array_0.aedt` and `cavity_antenna_unit_array_30.aedt` | [Millimeter Wave Broadband Circularly Polarized Antenna and Array with Stacked Structure](https://doi.org/10.1109/IWS52775.2021.9499712) · IEEE IWS, 2021 |
 | `ME_Dipole_Element.aedt`, `ME_Dipole_Element_Coax.aedt` and `ME_Dipole_Array_4x4.aedt` | [Broadband Circularly Polarized Magnetoelectric Dipole Antenna and Array for K-Band and Ka-Band Satellite Communications](https://doi.org/10.1109/TAP.2022.3140507) · IEEE TAP, 2022 |

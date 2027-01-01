@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: Cite the paper for each design used. The README maps the files to the references below. A citation to the collection alone is insufficient.
+message: Please cite the corresponding paper for each design you use. The README maps each file to the references below.
 title: Millimeter-Wave Antennas and Arrays
 authors:
 - family-names: Li
   given-names: Jiawang
 url: https://github.com/jiawang-bao/mmWave-CP-and-UWB-Antennas-HFSS
-license-url: https://github.com/jiawang-bao/mmWave-CP-and-UWB-Antennas-HFSS/blob/main/LICENSE.md
+license: CC-BY-NC-4.0
+license-url: https://creativecommons.org/licenses/by-nc/4.0/
 references:
 - type: conference-paper
   authors:
