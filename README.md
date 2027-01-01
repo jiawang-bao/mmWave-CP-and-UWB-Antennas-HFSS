@@ -1,6 +1,6 @@
 # Millimeter-Wave Antennas and Arrays
 
-> **Noncommercial use only.** Credit Jiawang Li and [cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+> **Noncommercial use only.** [Cite the paper for each design you use](#publications). [License terms](LICENSE.md)
 
 Explore **eight Ansys HFSS projects** from four papers on circularly polarized (CP) and ultrawideband (UWB) antennas. The first two studies pair a single element with a 4 × 4 array. The UWB studies cover a hybrid-mode element and a triple-mode PCB array.
 
