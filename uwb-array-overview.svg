@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">UWB_Array_4x4.aedt | 4 × 4 PCB antenna array</title>
+<desc id="description">The 30 by 45 mm board has a 4 by 4 array of strip radiators on top, a slotted ground plane in the middle and a 16-way feed underneath. Insets show the copper pattern of one element, the coupling slot and the feed layout. Layer spacing is exaggerated for clarity.</desc>
+<defs><linearGradient id="canvas" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eaf3f6"/><stop offset="0.47" stop-color="#f5f9fa"/><stop offset="0.65" stop-color="#fbfcfd"/><stop offset="1" stop-color="#fbfcfd"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0.92" y2="0.19"><stop offset="0" stop-color="#78bcc4" stop-opacity="0.87"/><stop offset="0.31" stop-color="#abdce1" stop-opacity="0.84"/><stop offset="0.65" stop-color="#e4f6f7" stop-opacity="0.9"/><stop offset="1" stop-color="#9ccfd6" stop-opacity="0.87"/></linearGradient>
+<linearGradient id="bond" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#d7e8ee" stop-opacity="0.8"/><stop offset="0.44" stop-color="#edf6f9" stop-opacity="0.89"/><stop offset="1" stop-color="#b4d4de" stop-opacity="0.88"/></linearGradient>
+<linearGradient id="plank1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4e97a6"/><stop offset="0.52" stop-color="#83bdc6"/><stop offset="1" stop-color="#5191a1"/></linearGradient>
+<linearGradient id="plank2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#347588"/><stop offset="0.63" stop-color="#7bb5c0"/><stop offset="1" stop-color="#478697"/></linearGradient>
+<linearGradient id="copper" x1="0.2" y1="0" x2="0.65" y2="0.95"><stop offset="0" stop-color="#d37835"/><stop offset="0.25" stop-color="#f6b76c"/><stop offset="0.51" stop-color="#ffe0a2"/><stop offset="0.7" stop-color="#f3a650"/><stop offset="1" stop-color="#dc7835"/></linearGradient>
+<linearGradient id="ground" x1="0.15" y1="0" x2="0.95" y2="0.6"><stop offset="0" stop-color="#af5524"/><stop offset="0.19" stop-color="#eb9144"/><stop offset="0.47" stop-color="#f8bc73"/><stop offset="0.71" stop-color="#ffe0a3"/><stop offset="1" stop-color="#c46c36"/></linearGradient>
+<linearGradient id="cutedge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#904519"/><stop offset="0.4" stop-color="#ba6227"/><stop offset="0.83" stop-color="#d4833d"/><stop offset="1" stop-color="#8e4219"/></linearGradient>
+<filter id="soft" x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="11"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.25" fill="#6999aa" opacity=".23"/></pattern>
+</defs>
+<rect x="0" y="0" width="1600" height="1100" fill="url(#canvas)" />
+<rect x="0" y="0" width="795" height="1100" fill="url(#grid)" />
+<path d="M43.8219 281.5709L43.8219 862.5709" stroke="#6995a4" stroke-width="1.8" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+<path d="M227.9378 441.2506L227.9378 1022.2506" stroke="#6995a4" stroke-width="1.8" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+<path d="M794.1781 324.4291L794.1781 905.4291" stroke="#6995a4" stroke-width="1.8" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+<path d="M610.0622 164.7494L610.0622 745.7494" stroke="#6995a4" stroke-width="1.8" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+<g filter="url(#soft)" opacity=".15">
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 897) translate(0 7.5)">
+<path d="M-15 -30h30v45h-30Z" stroke="none" fill="#103d45" stroke-width="1" />
+</g>
+</g>
+<path d="M43.8219 852.5709L227.9378 1012.2506L227.9378 1023.2506L43.8219 863.5709Z" stroke="#497888" fill="url(#plank2)" stroke-width="1.25" />
+<path d="M43.8219 862.1709L227.9378 1021.8506" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M227.9378 1012.2506L794.1781 895.4291L794.1781 906.4291L227.9378 1023.2506Z" stroke="#497888" fill="url(#plank1)" stroke-width="1.25" />
+<path d="M227.9378 1021.8506L794.1781 905.0291" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 874) translate(0 7.5)">
+<path d="M-15 -30h30v45h-30Z" stroke="#3d7889" fill="#d7e9ed" stroke-width="0.1" />
+<path d="M-14.94 -29.94h29.88v44.88h-29.88Z" stroke="#ffffff" fill="none" stroke-width="0.08" />
+<path d="M-1.1546 -30L-8.28 -30L-8.28 -24.92L-4.78 -24.92L-4.78 -29.5L-1.6547 -29.5L-1.3 -29.65ZM-0.4054 -30L6.72 -30L6.72 -24.92L3.22 -24.92L3.22 -29.5L0.0947 -29.5L-0.26 -29.65Z" stroke="#9d4d1f" fill="#efa64b" stroke-width="0.047" />
+<path d="M-0.86 -30L-0.96 -29.7856L-0.6 -29.7856L-0.7 -30ZM-0.96 -29.7856L-0.96 -0.03L-0.6 -0.03L-0.6 -29.7856ZM-0.78 -0.05L-0.96 -0.0425L-0.96 0.0425L-0.78 0.05ZM-0.96 -0.03L-8.1 -0.18L-8.1 0.18L-0.96 0.03ZM-8.235 0L-8.25 -0.18L-8.31 -0.18L-8.325 0ZM-8.25 -0.18L-8.1 -5L-8.46 -5L-8.31 -0.18ZM-9.28 -7.55L-9.46 -7.53L-9.46 -7.47L-9.28 -7.45ZM-9.46 -7.53L-13.03 -7.68L-13.03 -7.32L-9.46 -7.47ZM-12.97 -7.5L-13 -7.68L-13.06 -7.68L-13.09 -7.5ZM-13 -7.68L-12.85 -10.81L-13.21 -10.81L-13.06 -7.68ZM-12.4 -11.12L-10.32 -11.12L-10.32 -11.38L-12.4 -11.38ZM-13.09 -7.5L-13.06 -7.32L-13 -7.32L-12.97 -7.5ZM-13.06 -7.32L-13.21 -4.19L-12.85 -4.19L-13 -7.32ZM-12.4 -3.62L-10.32 -3.62L-10.32 -3.88L-12.4 -3.88ZM-9.28 -7.45L-9.1 -7.47L-9.1 -7.53L-9.28 -7.55ZM-9.1 -7.47L-5.53 -7.32L-5.53 -7.68L-9.1 -7.53ZM-5.47 -7.5L-5.5 -7.68L-5.56 -7.68L-5.59 -7.5ZM-5.5 -7.68L-5.35 -10.81L-5.71 -10.81L-5.56 -7.68ZM-4.9 -11.12L-2.82 -11.12L-2.82 -11.38L-4.9 -11.38ZM-5.59 -7.5L-5.56 -7.32L-5.5 -7.32L-5.47 -7.5ZM-5.56 -7.32L-5.71 -4.19L-5.35 -4.19L-5.5 -7.32ZM-4.9 -3.62L-2.82 -3.62L-2.82 -3.88L-4.9 -3.88ZM-8.325 0L-8.31 0.18L-8.25 0.18L-8.235 0ZM-8.31 0.18L-8.46 5L-8.1 5L-8.25 0.18ZM-9.28 7.45L-9.46 7.47L-9.46 7.53L-9.28 7.55ZM-9.46 7.47L-13.03 7.32L-13.03 7.68L-9.46 7.53ZM-12.97 7.5L-13 7.32L-13.06 7.32L-13.09 7.5ZM-13 7.32L-12.85 4.19L-13.21 4.19L-13.06 7.32ZM-12.4 3.88L-10.32 3.88L-10.32 3.62L-12.4 3.62ZM-13.09 7.5L-13.06 7.68L-13 7.68L-12.97 7.5ZM-13.06 7.68L-13.21 10.81L-12.85 10.81L-13 7.68ZM-12.4 11.38L-10.32 11.38L-10.32 11.12L-12.4 11.12ZM-9.28 7.55L-9.1 7.53L-9.1 7.47L-9.28 7.45ZM-9.1 7.53L-5.53 7.68L-5.53 7.32L-9.1 7.47ZM-5.47 7.5L-5.5 7.32L-5.56 7.32L-5.59 7.5ZM-5.5 7.32L-5.35 4.19L-5.71 4.19L-5.56 7.32ZM-4.9 3.88L-2.82 3.88L-2.82 3.62L-4.9 3.62ZM-5.59 7.5L-5.56 7.68L-5.5 7.68L-5.47 7.5ZM-5.56 7.68L-5.71 10.81L-5.35 10.81L-5.5 7.68ZM-4.9 11.38L-2.82 11.38L-2.82 11.12L-4.9 11.12ZM-0.78 0.05L-0.6 0.0425L-0.6 -0.0425L-0.78 -0.05ZM-0.6 0.03L6.54 0.18L6.54 -0.18L-0.6 -0.03ZM6.765 0L6.75 -0.18L6.69 -0.18L6.675 0ZM6.75 -0.18L6.9 -5L6.54 -5L6.69 -0.18ZM5.72 -7.55L5.54 -7.53L5.54 -7.47L5.72 -7.45ZM5.54 -7.53L1.97 -7.68L1.97 -7.32L5.54 -7.47ZM2.03 -7.5L2 -7.68L1.94 -7.68L1.91 -7.5ZM2 -7.68L2.15 -10.81L1.79 -10.81L1.94 -7.68ZM2.6 -11.12L4.68 -11.12L4.68 -11.38L2.6 -11.38ZM1.91 -7.5L1.94 -7.32L2 -7.32L2.03 -7.5ZM1.94 -7.32L1.79 -4.19L2.15 -4.19L2 -7.32ZM2.6 -3.62L4.68 -3.62L4.68 -3.88L2.6 -3.88ZM5.72 -7.45L5.9 -7.47L5.9 -7.53L5.72 -7.55ZM5.9 -7.47L9.47 -7.32L9.47 -7.68L5.9 -7.53ZM9.53 -7.5L9.5 -7.68L9.44 -7.68L9.41 -7.5ZM9.5 -7.68L9.65 -10.81L9.29 -10.81L9.44 -7.68ZM10.1 -11.12L12.18 -11.12L12.18 -11.38L10.1 -11.38ZM9.41 -7.5L9.44 -7.32L9.5 -7.32L9.53 -7.5ZM9.44 -7.32L9.29 -4.19L9.65 -4.19L9.5 -7.32ZM10.1 -3.62L12.18 -3.62L12.18 -3.88L10.1 -3.88ZM6.675 0L6.69 0.18L6.75 0.18L6.765 0ZM6.69 0.18L6.54 5L6.9 5L6.75 0.18ZM5.72 7.45L5.54 7.47L5.54 7.53L5.72 7.55ZM5.54 7.47L1.97 7.32L1.97 7.68L5.54 7.53ZM2.03 7.5L2 7.32L1.94 7.32L1.91 7.5ZM2 7.32L2.15 4.19L1.79 4.19L1.94 7.32ZM2.6 3.88L4.68 3.88L4.68 3.62L2.6 3.62ZM1.91 7.5L1.94 7.68L2 7.68L2.03 7.5ZM1.94 7.68L1.79 10.81L2.15 10.81L2 7.68ZM2.6 11.38L4.68 11.38L4.68 11.12L2.6 11.12ZM5.72 7.55L5.9 7.53L5.9 7.47L5.72 7.45ZM5.9 7.53L9.47 7.68L9.47 7.32L5.9 7.47ZM9.53 7.5L9.5 7.32L9.44 7.32L9.41 7.5ZM9.5 7.32L9.65 4.19L9.29 4.19L9.44 7.32ZM10.1 3.88L12.18 3.88L12.18 3.62L10.1 3.62ZM9.41 7.5L9.44 7.68L9.5 7.68L9.53 7.5ZM9.44 7.68L9.29 10.81L9.65 10.81L9.5 7.68ZM10.1 11.38L12.18 11.38L12.18 11.12L10.1 11.12Z" stroke="#9d4d1f" fill="#e8923b" stroke-width="0.065" stroke-linejoin="round"/>
+<path d="M-8.28 -5L-8.28 -5.54L-9.28 -5.54L-9.28 -7.5M-13.03 -10.81L-13.03 -11.25L-12.4 -11.25M-13.03 -4.19L-13.03 -3.75L-12.4 -3.75M-5.53 -10.81L-5.53 -11.25L-4.9 -11.25M-5.53 -4.19L-5.53 -3.75L-4.9 -3.75M-8.28 5L-8.28 5.54L-9.28 5.54L-9.28 7.5M-13.03 4.19L-13.03 3.75L-12.4 3.75M-13.03 10.81L-13.03 11.25L-12.4 11.25M-5.53 4.19L-5.53 3.75L-4.9 3.75M-5.53 10.81L-5.53 11.25L-4.9 11.25M6.72 -5L6.72 -5.54L5.72 -5.54L5.72 -7.5M1.97 -10.81L1.97 -11.25L2.6 -11.25M1.97 -4.19L1.97 -3.75L2.6 -3.75M9.47 -10.81L9.47 -11.25L10.1 -11.25M9.47 -4.19L9.47 -3.75L10.1 -3.75M6.72 5L6.72 5.54L5.72 5.54L5.72 7.5M1.97 4.19L1.97 3.75L2.6 3.75M1.97 10.81L1.97 11.25L2.6 11.25M9.47 4.19L9.47 3.75L10.1 3.75M9.47 10.81L9.47 11.25L10.1 11.25" stroke="#9d4d1f" fill="none" stroke-width="0.425" stroke-linejoin="bevel"/>
+<path d="M-8.28 -5L-8.28 -5.54L-9.28 -5.54L-9.28 -7.5M-13.03 -10.81L-13.03 -11.25L-12.4 -11.25M-13.03 -4.19L-13.03 -3.75L-12.4 -3.75M-5.53 -10.81L-5.53 -11.25L-4.9 -11.25M-5.53 -4.19L-5.53 -3.75L-4.9 -3.75M-8.28 5L-8.28 5.54L-9.28 5.54L-9.28 7.5M-13.03 4.19L-13.03 3.75L-12.4 3.75M-13.03 10.81L-13.03 11.25L-12.4 11.25M-5.53 4.19L-5.53 3.75L-4.9 3.75M-5.53 10.81L-5.53 11.25L-4.9 11.25M6.72 -5L6.72 -5.54L5.72 -5.54L5.72 -7.5M1.97 -10.81L1.97 -11.25L2.6 -11.25M1.97 -4.19L1.97 -3.75L2.6 -3.75M9.47 -10.81L9.47 -11.25L10.1 -11.25M9.47 -4.19L9.47 -3.75L10.1 -3.75M6.72 5L6.72 5.54L5.72 5.54L5.72 7.5M1.97 4.19L1.97 3.75L2.6 3.75M1.97 10.81L1.97 11.25L2.6 11.25M9.47 4.19L9.47 3.75L10.1 3.75M9.47 10.81L9.47 11.25L10.1 11.25" stroke="#e8923b" fill="none" stroke-width="0.36" stroke-linejoin="bevel"/>
+</g>
+<path d="M43.8219 568.5709L227.9378 728.2506L227.9378 733.2506L43.8219 573.5709Z" stroke="#a95f2b" fill="url(#cutedge)" stroke-width="1.25" />
+<path d="M227.9378 728.2506L794.1781 611.4291L794.1781 616.4291L227.9378 733.2506Z" stroke="#a95f2b" fill="url(#cutedge)" stroke-width="1.25" />
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 590) translate(0 7.5)">
+<path d="M-15 -30h30v45h-30Z" stroke="#ac5b2b" fill="url(#ground)" stroke-width="0.085" />
+<path d="M-11.465 -14.6h0.43v6.7h-0.43ZM-11.465 -7.1h0.43v6.7h-0.43ZM-11.465 0.4h0.43v6.7h-0.43ZM-11.465 7.9h0.43v6.7h-0.43ZM-3.965 -14.6h0.43v6.7h-0.43ZM-3.965 -7.1h0.43v6.7h-0.43ZM-3.965 0.4h0.43v6.7h-0.43ZM-3.965 7.9h0.43v6.7h-0.43ZM3.535 -14.6h0.43v6.7h-0.43ZM3.535 -7.1h0.43v6.7h-0.43ZM3.535 0.4h0.43v6.7h-0.43ZM3.535 7.9h0.43v6.7h-0.43ZM11.035 -14.6h0.43v6.7h-0.43ZM11.035 -7.1h0.43v6.7h-0.43ZM11.035 0.4h0.43v6.7h-0.43ZM11.035 7.9h0.43v6.7h-0.43Z" stroke="#8b441f" fill="#28495b" stroke-width="0.09" />
+<ellipse cx="-12.05" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+</g>
+<path d="M43.8219 298.5709L80.6451 330.5068L80.6451 337.5068L43.8219 305.5709Z" stroke="#497888" fill="#9abecf" stroke-width="1.25" />
+<path d="M43.8219 304.1709L80.6451 336.1068" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M80.6451 330.5068L149.8523 316.2287L149.8523 323.2287L80.6451 337.5068Z" stroke="#497888" fill="#b9dbe3" stroke-width="1.25" />
+<path d="M80.6451 336.1068L149.8523 321.8287" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M149.8523 316.2287L248.0474 401.3912L248.0474 408.3912L149.8523 323.2287Z" stroke="#497888" fill="#9abecf" stroke-width="1.25" />
+<path d="M149.8523 321.8287L248.0474 406.9912" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M178.8402 415.6694L227.9378 458.2506L227.9378 465.2506L178.8402 422.6694Z" stroke="#497888" fill="#9abecf" stroke-width="1.25" />
+<path d="M178.8402 421.2694L227.9378 463.8506" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M227.9378 458.2506L794.1781 341.4291L794.1781 348.4291L227.9378 465.2506Z" stroke="#497888" fill="#b9dbe3" stroke-width="1.25" />
+<path d="M227.9378 463.8506L794.1781 347.0291" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M43.8219 281.5709L80.6451 313.5068L80.6451 330.5068L43.8219 298.5709Z" stroke="#497888" fill="url(#plank2)" stroke-width="1.25" />
+<path d="M43.8219 297.1709L80.6451 329.1068" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M80.6451 313.5068L149.8523 299.2287L149.8523 316.2287L80.6451 330.5068Z" stroke="#497888" fill="url(#plank1)" stroke-width="1.25" />
+<path d="M80.6451 329.1068L149.8523 314.8287" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M149.8523 299.2287L248.0474 384.3912L248.0474 401.3912L149.8523 316.2287Z" stroke="#497888" fill="url(#plank2)" stroke-width="1.25" />
+<path d="M149.8523 314.8287L248.0474 399.9912" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M178.8402 398.6694L227.9378 441.2506L227.9378 458.2506L178.8402 415.6694Z" stroke="#497888" fill="url(#plank2)" stroke-width="1.25" />
+<path d="M178.8402 414.2694L227.9378 456.8506" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<path d="M227.9378 441.2506L794.1781 324.4291L794.1781 341.4291L227.9378 458.2506Z" stroke="#497888" fill="url(#plank1)" stroke-width="1.25" />
+<path d="M227.9378 456.8506L794.1781 340.0291" stroke="#deffff" stroke-width="1" fill="none" opacity=".83"/>
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 303) translate(0 7.5)">
+<path d="M-15 -30L-9 -30L-9 -24.5L7 -24.5L7 -30L15 -30L15 15L-15 15Z" stroke="none" fill="#e1f3f5" stroke-width="1" />
+<path d="M-15 -30L-9 -30L-9 -24.5L7 -24.5L7 -30L15 -30L15 15L-15 15Z" stroke="#457d8f" fill="url(#glass)" stroke-width="0.11" />
+<path d="M-14.9 -29.9H-9.1V-24.4H7.1V-29.9H14.9V14.9H-14.9Z" stroke="#ecffff" fill="none" stroke-width="0.095" />
+</g>
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 302.7) translate(0 7.5)">
+<path d="M-13.6 -13.65h1.95v0.8h-1.95ZM-13.6 -9.65h1.95v0.8h-1.95ZM-12.15 -12.45h0.6v2.4h-0.6ZM-12.95 -12.45h0.6v2.4h-0.6ZM-10.85 -13.65h1.95v0.8h-1.95ZM-10.85 -9.65h1.95v0.8h-1.95ZM-10.95 -12.45h0.6v2.4h-0.6ZM-10.15 -12.45h0.6v2.4h-0.6ZM-13.6 -6.15h1.95v0.8h-1.95ZM-13.6 -2.15h1.95v0.8h-1.95ZM-12.15 -4.95h0.6v2.4h-0.6ZM-12.95 -4.95h0.6v2.4h-0.6ZM-10.85 -6.15h1.95v0.8h-1.95ZM-10.85 -2.15h1.95v0.8h-1.95ZM-10.95 -4.95h0.6v2.4h-0.6ZM-10.15 -4.95h0.6v2.4h-0.6ZM-13.6 1.35h1.95v0.8h-1.95ZM-13.6 5.35h1.95v0.8h-1.95ZM-12.15 2.55h0.6v2.4h-0.6ZM-12.95 2.55h0.6v2.4h-0.6ZM-10.85 1.35h1.95v0.8h-1.95ZM-10.85 5.35h1.95v0.8h-1.95ZM-10.95 2.55h0.6v2.4h-0.6ZM-10.15 2.55h0.6v2.4h-0.6ZM-13.6 8.85h1.95v0.8h-1.95ZM-13.6 12.85h1.95v0.8h-1.95ZM-12.15 10.05h0.6v2.4h-0.6ZM-12.95 10.05h0.6v2.4h-0.6ZM-10.85 8.85h1.95v0.8h-1.95ZM-10.85 12.85h1.95v0.8h-1.95ZM-10.95 10.05h0.6v2.4h-0.6ZM-10.15 10.05h0.6v2.4h-0.6ZM-6.1 -13.65h1.95v0.8h-1.95ZM-6.1 -9.65h1.95v0.8h-1.95ZM-4.65 -12.45h0.6v2.4h-0.6ZM-5.45 -12.45h0.6v2.4h-0.6ZM-3.35 -13.65h1.95v0.8h-1.95ZM-3.35 -9.65h1.95v0.8h-1.95ZM-3.45 -12.45h0.6v2.4h-0.6ZM-2.65 -12.45h0.6v2.4h-0.6ZM-6.1 -6.15h1.95v0.8h-1.95ZM-6.1 -2.15h1.95v0.8h-1.95ZM-4.65 -4.95h0.6v2.4h-0.6ZM-5.45 -4.95h0.6v2.4h-0.6ZM-3.35 -6.15h1.95v0.8h-1.95ZM-3.35 -2.15h1.95v0.8h-1.95ZM-3.45 -4.95h0.6v2.4h-0.6ZM-2.65 -4.95h0.6v2.4h-0.6ZM-6.1 1.35h1.95v0.8h-1.95ZM-6.1 5.35h1.95v0.8h-1.95ZM-4.65 2.55h0.6v2.4h-0.6ZM-5.45 2.55h0.6v2.4h-0.6ZM-3.35 1.35h1.95v0.8h-1.95ZM-3.35 5.35h1.95v0.8h-1.95ZM-3.45 2.55h0.6v2.4h-0.6ZM-2.65 2.55h0.6v2.4h-0.6ZM-6.1 8.85h1.95v0.8h-1.95ZM-6.1 12.85h1.95v0.8h-1.95ZM-4.65 10.05h0.6v2.4h-0.6ZM-5.45 10.05h0.6v2.4h-0.6ZM-3.35 8.85h1.95v0.8h-1.95ZM-3.35 12.85h1.95v0.8h-1.95ZM-3.45 10.05h0.6v2.4h-0.6ZM-2.65 10.05h0.6v2.4h-0.6ZM1.4 -13.65h1.95v0.8h-1.95ZM1.4 -9.65h1.95v0.8h-1.95ZM2.85 -12.45h0.6v2.4h-0.6ZM2.05 -12.45h0.6v2.4h-0.6ZM4.15 -13.65h1.95v0.8h-1.95ZM4.15 -9.65h1.95v0.8h-1.95ZM4.05 -12.45h0.6v2.4h-0.6ZM4.85 -12.45h0.6v2.4h-0.6ZM1.4 -6.15h1.95v0.8h-1.95ZM1.4 -2.15h1.95v0.8h-1.95ZM2.85 -4.95h0.6v2.4h-0.6ZM2.05 -4.95h0.6v2.4h-0.6ZM4.15 -6.15h1.95v0.8h-1.95ZM4.15 -2.15h1.95v0.8h-1.95ZM4.05 -4.95h0.6v2.4h-0.6ZM4.85 -4.95h0.6v2.4h-0.6ZM1.4 1.35h1.95v0.8h-1.95ZM1.4 5.35h1.95v0.8h-1.95ZM2.85 2.55h0.6v2.4h-0.6ZM2.05 2.55h0.6v2.4h-0.6ZM4.15 1.35h1.95v0.8h-1.95ZM4.15 5.35h1.95v0.8h-1.95ZM4.05 2.55h0.6v2.4h-0.6ZM4.85 2.55h0.6v2.4h-0.6ZM1.4 8.85h1.95v0.8h-1.95ZM1.4 12.85h1.95v0.8h-1.95ZM2.85 10.05h0.6v2.4h-0.6ZM2.05 10.05h0.6v2.4h-0.6ZM4.15 8.85h1.95v0.8h-1.95ZM4.15 12.85h1.95v0.8h-1.95ZM4.05 10.05h0.6v2.4h-0.6ZM4.85 10.05h0.6v2.4h-0.6ZM8.9 -13.65h1.95v0.8h-1.95ZM8.9 -9.65h1.95v0.8h-1.95ZM10.35 -12.45h0.6v2.4h-0.6ZM9.55 -12.45h0.6v2.4h-0.6ZM11.65 -13.65h1.95v0.8h-1.95ZM11.65 -9.65h1.95v0.8h-1.95ZM11.55 -12.45h0.6v2.4h-0.6ZM12.35 -12.45h0.6v2.4h-0.6ZM8.9 -6.15h1.95v0.8h-1.95ZM8.9 -2.15h1.95v0.8h-1.95ZM10.35 -4.95h0.6v2.4h-0.6ZM9.55 -4.95h0.6v2.4h-0.6ZM11.65 -6.15h1.95v0.8h-1.95ZM11.65 -2.15h1.95v0.8h-1.95ZM11.55 -4.95h0.6v2.4h-0.6ZM12.35 -4.95h0.6v2.4h-0.6ZM8.9 1.35h1.95v0.8h-1.95ZM8.9 5.35h1.95v0.8h-1.95ZM10.35 2.55h0.6v2.4h-0.6ZM9.55 2.55h0.6v2.4h-0.6ZM11.65 1.35h1.95v0.8h-1.95ZM11.65 5.35h1.95v0.8h-1.95ZM11.55 2.55h0.6v2.4h-0.6ZM12.35 2.55h0.6v2.4h-0.6ZM8.9 8.85h1.95v0.8h-1.95ZM8.9 12.85h1.95v0.8h-1.95ZM10.35 10.05h0.6v2.4h-0.6ZM9.55 10.05h0.6v2.4h-0.6ZM11.65 8.85h1.95v0.8h-1.95ZM11.65 12.85h1.95v0.8h-1.95ZM11.55 10.05h0.6v2.4h-0.6ZM12.35 10.05h0.6v2.4h-0.6Z" stroke="#8e471c" fill="#a85b23" stroke-width="0.06" />
+</g>
+<g transform="matrix(6.137196 5.322658 12.583117 -2.596034 419 300.4) translate(0 7.5)">
+<path d="M-13.6 -13.65h1.95v0.8h-1.95ZM-13.6 -9.65h1.95v0.8h-1.95ZM-12.15 -12.45h0.6v2.4h-0.6ZM-12.95 -12.45h0.6v2.4h-0.6ZM-10.85 -13.65h1.95v0.8h-1.95ZM-10.85 -9.65h1.95v0.8h-1.95ZM-10.95 -12.45h0.6v2.4h-0.6ZM-10.15 -12.45h0.6v2.4h-0.6ZM-13.6 -6.15h1.95v0.8h-1.95ZM-13.6 -2.15h1.95v0.8h-1.95ZM-12.15 -4.95h0.6v2.4h-0.6ZM-12.95 -4.95h0.6v2.4h-0.6ZM-10.85 -6.15h1.95v0.8h-1.95ZM-10.85 -2.15h1.95v0.8h-1.95ZM-10.95 -4.95h0.6v2.4h-0.6ZM-10.15 -4.95h0.6v2.4h-0.6ZM-13.6 1.35h1.95v0.8h-1.95ZM-13.6 5.35h1.95v0.8h-1.95ZM-12.15 2.55h0.6v2.4h-0.6ZM-12.95 2.55h0.6v2.4h-0.6ZM-10.85 1.35h1.95v0.8h-1.95ZM-10.85 5.35h1.95v0.8h-1.95ZM-10.95 2.55h0.6v2.4h-0.6ZM-10.15 2.55h0.6v2.4h-0.6ZM-13.6 8.85h1.95v0.8h-1.95ZM-13.6 12.85h1.95v0.8h-1.95ZM-12.15 10.05h0.6v2.4h-0.6ZM-12.95 10.05h0.6v2.4h-0.6ZM-10.85 8.85h1.95v0.8h-1.95ZM-10.85 12.85h1.95v0.8h-1.95ZM-10.95 10.05h0.6v2.4h-0.6ZM-10.15 10.05h0.6v2.4h-0.6ZM-6.1 -13.65h1.95v0.8h-1.95ZM-6.1 -9.65h1.95v0.8h-1.95ZM-4.65 -12.45h0.6v2.4h-0.6ZM-5.45 -12.45h0.6v2.4h-0.6ZM-3.35 -13.65h1.95v0.8h-1.95ZM-3.35 -9.65h1.95v0.8h-1.95ZM-3.45 -12.45h0.6v2.4h-0.6ZM-2.65 -12.45h0.6v2.4h-0.6ZM-6.1 -6.15h1.95v0.8h-1.95ZM-6.1 -2.15h1.95v0.8h-1.95ZM-4.65 -4.95h0.6v2.4h-0.6ZM-5.45 -4.95h0.6v2.4h-0.6ZM-3.35 -6.15h1.95v0.8h-1.95ZM-3.35 -2.15h1.95v0.8h-1.95ZM-3.45 -4.95h0.6v2.4h-0.6ZM-2.65 -4.95h0.6v2.4h-0.6ZM-6.1 1.35h1.95v0.8h-1.95ZM-6.1 5.35h1.95v0.8h-1.95ZM-4.65 2.55h0.6v2.4h-0.6ZM-5.45 2.55h0.6v2.4h-0.6ZM-3.35 1.35h1.95v0.8h-1.95ZM-3.35 5.35h1.95v0.8h-1.95ZM-3.45 2.55h0.6v2.4h-0.6ZM-2.65 2.55h0.6v2.4h-0.6ZM-6.1 8.85h1.95v0.8h-1.95ZM-6.1 12.85h1.95v0.8h-1.95ZM-4.65 10.05h0.6v2.4h-0.6ZM-5.45 10.05h0.6v2.4h-0.6ZM-3.35 8.85h1.95v0.8h-1.95ZM-3.35 12.85h1.95v0.8h-1.95ZM-3.45 10.05h0.6v2.4h-0.6ZM-2.65 10.05h0.6v2.4h-0.6ZM1.4 -13.65h1.95v0.8h-1.95ZM1.4 -9.65h1.95v0.8h-1.95ZM2.85 -12.45h0.6v2.4h-0.6ZM2.05 -12.45h0.6v2.4h-0.6ZM4.15 -13.65h1.95v0.8h-1.95ZM4.15 -9.65h1.95v0.8h-1.95ZM4.05 -12.45h0.6v2.4h-0.6ZM4.85 -12.45h0.6v2.4h-0.6ZM1.4 -6.15h1.95v0.8h-1.95ZM1.4 -2.15h1.95v0.8h-1.95ZM2.85 -4.95h0.6v2.4h-0.6ZM2.05 -4.95h0.6v2.4h-0.6ZM4.15 -6.15h1.95v0.8h-1.95ZM4.15 -2.15h1.95v0.8h-1.95ZM4.05 -4.95h0.6v2.4h-0.6ZM4.85 -4.95h0.6v2.4h-0.6ZM1.4 1.35h1.95v0.8h-1.95ZM1.4 5.35h1.95v0.8h-1.95ZM2.85 2.55h0.6v2.4h-0.6ZM2.05 2.55h0.6v2.4h-0.6ZM4.15 1.35h1.95v0.8h-1.95ZM4.15 5.35h1.95v0.8h-1.95ZM4.05 2.55h0.6v2.4h-0.6ZM4.85 2.55h0.6v2.4h-0.6ZM1.4 8.85h1.95v0.8h-1.95ZM1.4 12.85h1.95v0.8h-1.95ZM2.85 10.05h0.6v2.4h-0.6ZM2.05 10.05h0.6v2.4h-0.6ZM4.15 8.85h1.95v0.8h-1.95ZM4.15 12.85h1.95v0.8h-1.95ZM4.05 10.05h0.6v2.4h-0.6ZM4.85 10.05h0.6v2.4h-0.6ZM8.9 -13.65h1.95v0.8h-1.95ZM8.9 -9.65h1.95v0.8h-1.95ZM10.35 -12.45h0.6v2.4h-0.6ZM9.55 -12.45h0.6v2.4h-0.6ZM11.65 -13.65h1.95v0.8h-1.95ZM11.65 -9.65h1.95v0.8h-1.95ZM11.55 -12.45h0.6v2.4h-0.6ZM12.35 -12.45h0.6v2.4h-0.6ZM8.9 -6.15h1.95v0.8h-1.95ZM8.9 -2.15h1.95v0.8h-1.95ZM10.35 -4.95h0.6v2.4h-0.6ZM9.55 -4.95h0.6v2.4h-0.6ZM11.65 -6.15h1.95v0.8h-1.95ZM11.65 -2.15h1.95v0.8h-1.95ZM11.55 -4.95h0.6v2.4h-0.6ZM12.35 -4.95h0.6v2.4h-0.6ZM8.9 1.35h1.95v0.8h-1.95ZM8.9 5.35h1.95v0.8h-1.95ZM10.35 2.55h0.6v2.4h-0.6ZM9.55 2.55h0.6v2.4h-0.6ZM11.65 1.35h1.95v0.8h-1.95ZM11.65 5.35h1.95v0.8h-1.95ZM11.55 2.55h0.6v2.4h-0.6ZM12.35 2.55h0.6v2.4h-0.6ZM8.9 8.85h1.95v0.8h-1.95ZM8.9 12.85h1.95v0.8h-1.95ZM10.35 10.05h0.6v2.4h-0.6ZM9.55 10.05h0.6v2.4h-0.6ZM11.65 8.85h1.95v0.8h-1.95ZM11.65 12.85h1.95v0.8h-1.95ZM11.55 10.05h0.6v2.4h-0.6ZM12.35 10.05h0.6v2.4h-0.6Z" stroke="#995027" fill="url(#copper)" stroke-width="0.065" />
+<ellipse cx="-12.05" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-12.05" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-10.45" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-4.55" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="-2.95" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="2.95" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="4.55" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="-1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="1.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="5.75" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="10.45" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="9.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+<ellipse cx="12.05" cy="13.25" rx="0.15" ry="0.15" fill="#674428" stroke="#fff2cb" stroke-width=".034"/>
+</g>
+<path d="M42.8117 276.674L35.5377 241.4166" stroke="#365163" stroke-width="1.4" fill="none" />
+<path d="M609.0519 159.8525L601.7779 124.595" stroke="#365163" stroke-width="1.4" fill="none" />
+<g transform="translate(320.4763 191.8202) rotate(-11.6572)">
+<path d="M-53 0L-289.0827 0" stroke="#365163" stroke-width="1.7" fill="none" />
+<path d="M-289.0827255853641 0l14 -4v8Z" stroke="none" fill="#365163" stroke-width="1" />
+<path d="M53 0L289.0827 0" stroke="#365163" stroke-width="1.7" fill="none" />
+<path d="M289.0827255853641 0l-14 -4v8Z" stroke="none" fill="#365163" stroke-width="1" />
+<text x="0" y="8" font-size="25" font-weight="700" fill="#102b3c" text-anchor="middle">45 mm</text>
+</g>
+<path d="M613.3382 160.9721L636.9252 133.7755" stroke="#365163" stroke-width="1.4" fill="none" />
+<path d="M797.454 320.6518L821.041 293.4552" stroke="#365163" stroke-width="1.4" fill="none" />
+<g transform="translate(723.0863 220.4145) rotate(40.9344)">
+<path d="M-53 0L-121.8568 0" stroke="#365163" stroke-width="1.7" fill="none" />
+<path d="M-121.85676070814927 0l14 -4v8Z" stroke="none" fill="#365163" stroke-width="1" />
+<path d="M53 0L121.8568 0" stroke="#365163" stroke-width="1.7" fill="none" />
+<path d="M121.85676070814927 0l-14 -4v8Z" stroke="none" fill="#365163" stroke-width="1" />
+<text x="0" y="8" font-size="25" font-weight="700" fill="#102b3c" text-anchor="middle">30 mm</text>
+</g>
+<path d="M785.7539 323.2021h25l14 -8.2021H839" stroke="#4c7f8e" fill="none" stroke-width="2.2" />
+<ellipse cx="785.7539" cy="323.2021" rx="5.75" ry="5.75" fill="#006f74" stroke="#fff" stroke-width="1.8"/>
+<g transform="translate(959 303)">
+<g transform="scale(27.3333)">
+<g transform="translate(0 0) scale(1 -1)">
+<path d="M-3.75 -3.75h7.5v7.5h-7.5Z" stroke="#89b1bb" fill="#e1eef1" stroke-width="0.045" />
+<path d="M-2.35 -2.4h1.95v0.8h-1.95ZM-2.35 1.6h1.95v0.8h-1.95ZM-0.9 -1.2h0.6v2.4h-0.6ZM-1.7 -1.2h0.6v2.4h-0.6ZM0.4 -2.4h1.95v0.8h-1.95ZM0.4 1.6h1.95v0.8h-1.95ZM0.3 -1.2h0.6v2.4h-0.6ZM1.1 -1.2h0.6v2.4h-0.6Z" stroke="#985224" fill="#efab5c" stroke-width="0.046" />
+<ellipse cx="-0.8" cy="-2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="-0.8" cy="2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="0.8" cy="-2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="0.8" cy="2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+</g>
+</g>
+</g>
+<text x="1090" y="251" font-size="36" font-weight="700" fill="#102b3c" letter-spacing="-.75">Radiating elements</text>
+<text x="1090" y="304" font-size="26" font-weight="400" fill="#365163" >The 4 × 4 array has a 7.5 mm pitch.</text>
+<text x="1090" y="341" font-size="26" font-weight="400" fill="#365163" >Each element has four shorted</text>
+<text x="1090" y="378" font-size="26" font-weight="400" fill="#365163" >strips and four parasitic strips.</text>
+<path d="M843 446.5L1545 446.5" stroke="#c7dce2" stroke-width="1.6" fill="none" />
+<path d="M785.7539 610.2021h25l14 -8.2021H839" stroke="#4c7f8e" fill="none" stroke-width="2.2" />
+<ellipse cx="785.7539" cy="610.2021" rx="5.75" ry="5.75" fill="#006f74" stroke="#fff" stroke-width="1.8"/>
+<g transform="translate(959 590)">
+<g transform="scale(27.3333)">
+<g transform="translate(0 0) scale(1 -1)">
+<path d="M-3.75 -3.75h7.5v7.5h-7.5Z" stroke="#89b1bb" fill="#e1eef1" stroke-width="0.045" />
+<path d="M-3.75 -3.75h7.5v7.5h-7.5ZM-0.215 -3.35h0.43v6.7h-0.43Z" stroke="#ad652d" fill="#f4b76f" stroke-width="0.045" fill-rule="evenodd"/>
+<path d="M-0.215 -3.35h0.43v6.7h-0.43Z" stroke="#985224" fill="#2b5266" stroke-width="0.04" />
+<ellipse cx="-0.8" cy="-2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="-0.8" cy="2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="0.8" cy="-2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+<ellipse cx="0.8" cy="2" rx="0.15" ry="0.15" fill="#115465" stroke="#fff9df" stroke-width=".046"/>
+</g>
+</g>
+</g>
+<text x="1090" y="538" font-size="36" font-weight="700" fill="#102b3c" letter-spacing="-.75">Slotted ground plane</text>
+<text x="1090" y="591" font-size="26" font-weight="400" fill="#365163" >Each element couples through a</text>
+<text x="1090" y="628" font-size="26" font-weight="400" fill="#365163" >6.70 × 0.43 mm slot and has four</text>
+<text x="1090" y="665" font-size="26" font-weight="400" fill="#365163" >shorting vias, each Ø0.30 mm.</text>
+<path d="M843 732L1545 732" stroke="#c7dce2" stroke-width="1.6" fill="none" />
+<path d="M785.7539 894.2021h25l14 -8.2021H839" stroke="#4c7f8e" fill="none" stroke-width="2.2" />
+<ellipse cx="785.7539" cy="894.2021" rx="5.75" ry="5.75" fill="#006f74" stroke="#fff" stroke-width="1.8"/>
+<g transform="translate(959 874)">
+<g transform="scale(4.555555555555555) matrix(0 1 1 0 7.5 0)">
+<path d="M-15 -30h30v45h-30Z" stroke="#7ea6b4" fill="#dfedf1" stroke-width="0.24" />
+<path d="M-1.1546 -30L-8.28 -30L-8.28 -24.92L-4.78 -24.92L-4.78 -29.5L-1.6547 -29.5L-1.3 -29.65ZM-0.4054 -30L6.72 -30L6.72 -24.92L3.22 -24.92L3.22 -29.5L0.0947 -29.5L-0.26 -29.65Z" stroke="#aa571f" fill="#efa64b" stroke-width="0.047" />
+<path d="M-0.86 -30L-0.96 -29.7856L-0.6 -29.7856L-0.7 -30ZM-0.96 -29.7856L-0.96 -0.03L-0.6 -0.03L-0.6 -29.7856ZM-0.78 -0.05L-0.96 -0.0425L-0.96 0.0425L-0.78 0.05ZM-0.96 -0.03L-8.1 -0.18L-8.1 0.18L-0.96 0.03ZM-8.235 0L-8.25 -0.18L-8.31 -0.18L-8.325 0ZM-8.25 -0.18L-8.1 -5L-8.46 -5L-8.31 -0.18ZM-9.28 -7.55L-9.46 -7.53L-9.46 -7.47L-9.28 -7.45ZM-9.46 -7.53L-13.03 -7.68L-13.03 -7.32L-9.46 -7.47ZM-12.97 -7.5L-13 -7.68L-13.06 -7.68L-13.09 -7.5ZM-13 -7.68L-12.85 -10.81L-13.21 -10.81L-13.06 -7.68ZM-12.4 -11.12L-10.32 -11.12L-10.32 -11.38L-12.4 -11.38ZM-13.09 -7.5L-13.06 -7.32L-13 -7.32L-12.97 -7.5ZM-13.06 -7.32L-13.21 -4.19L-12.85 -4.19L-13 -7.32ZM-12.4 -3.62L-10.32 -3.62L-10.32 -3.88L-12.4 -3.88ZM-9.28 -7.45L-9.1 -7.47L-9.1 -7.53L-9.28 -7.55ZM-9.1 -7.47L-5.53 -7.32L-5.53 -7.68L-9.1 -7.53ZM-5.47 -7.5L-5.5 -7.68L-5.56 -7.68L-5.59 -7.5ZM-5.5 -7.68L-5.35 -10.81L-5.71 -10.81L-5.56 -7.68ZM-4.9 -11.12L-2.82 -11.12L-2.82 -11.38L-4.9 -11.38ZM-5.59 -7.5L-5.56 -7.32L-5.5 -7.32L-5.47 -7.5ZM-5.56 -7.32L-5.71 -4.19L-5.35 -4.19L-5.5 -7.32ZM-4.9 -3.62L-2.82 -3.62L-2.82 -3.88L-4.9 -3.88ZM-8.325 0L-8.31 0.18L-8.25 0.18L-8.235 0ZM-8.31 0.18L-8.46 5L-8.1 5L-8.25 0.18ZM-9.28 7.45L-9.46 7.47L-9.46 7.53L-9.28 7.55ZM-9.46 7.47L-13.03 7.32L-13.03 7.68L-9.46 7.53ZM-12.97 7.5L-13 7.32L-13.06 7.32L-13.09 7.5ZM-13 7.32L-12.85 4.19L-13.21 4.19L-13.06 7.32ZM-12.4 3.88L-10.32 3.88L-10.32 3.62L-12.4 3.62ZM-13.09 7.5L-13.06 7.68L-13 7.68L-12.97 7.5ZM-13.06 7.68L-13.21 10.81L-12.85 10.81L-13 7.68ZM-12.4 11.38L-10.32 11.38L-10.32 11.12L-12.4 11.12ZM-9.28 7.55L-9.1 7.53L-9.1 7.47L-9.28 7.45ZM-9.1 7.53L-5.53 7.68L-5.53 7.32L-9.1 7.47ZM-5.47 7.5L-5.5 7.32L-5.56 7.32L-5.59 7.5ZM-5.5 7.32L-5.35 4.19L-5.71 4.19L-5.56 7.32ZM-4.9 3.88L-2.82 3.88L-2.82 3.62L-4.9 3.62ZM-5.59 7.5L-5.56 7.68L-5.5 7.68L-5.47 7.5ZM-5.56 7.68L-5.71 10.81L-5.35 10.81L-5.5 7.68ZM-4.9 11.38L-2.82 11.38L-2.82 11.12L-4.9 11.12ZM-0.78 0.05L-0.6 0.0425L-0.6 -0.0425L-0.78 -0.05ZM-0.6 0.03L6.54 0.18L6.54 -0.18L-0.6 -0.03ZM6.765 0L6.75 -0.18L6.69 -0.18L6.675 0ZM6.75 -0.18L6.9 -5L6.54 -5L6.69 -0.18ZM5.72 -7.55L5.54 -7.53L5.54 -7.47L5.72 -7.45ZM5.54 -7.53L1.97 -7.68L1.97 -7.32L5.54 -7.47ZM2.03 -7.5L2 -7.68L1.94 -7.68L1.91 -7.5ZM2 -7.68L2.15 -10.81L1.79 -10.81L1.94 -7.68ZM2.6 -11.12L4.68 -11.12L4.68 -11.38L2.6 -11.38ZM1.91 -7.5L1.94 -7.32L2 -7.32L2.03 -7.5ZM1.94 -7.32L1.79 -4.19L2.15 -4.19L2 -7.32ZM2.6 -3.62L4.68 -3.62L4.68 -3.88L2.6 -3.88ZM5.72 -7.45L5.9 -7.47L5.9 -7.53L5.72 -7.55ZM5.9 -7.47L9.47 -7.32L9.47 -7.68L5.9 -7.53ZM9.53 -7.5L9.5 -7.68L9.44 -7.68L9.41 -7.5ZM9.5 -7.68L9.65 -10.81L9.29 -10.81L9.44 -7.68ZM10.1 -11.12L12.18 -11.12L12.18 -11.38L10.1 -11.38ZM9.41 -7.5L9.44 -7.32L9.5 -7.32L9.53 -7.5ZM9.44 -7.32L9.29 -4.19L9.65 -4.19L9.5 -7.32ZM10.1 -3.62L12.18 -3.62L12.18 -3.88L10.1 -3.88ZM6.675 0L6.69 0.18L6.75 0.18L6.765 0ZM6.69 0.18L6.54 5L6.9 5L6.75 0.18ZM5.72 7.45L5.54 7.47L5.54 7.53L5.72 7.55ZM5.54 7.47L1.97 7.32L1.97 7.68L5.54 7.53ZM2.03 7.5L2 7.32L1.94 7.32L1.91 7.5ZM2 7.32L2.15 4.19L1.79 4.19L1.94 7.32ZM2.6 3.88L4.68 3.88L4.68 3.62L2.6 3.62ZM1.91 7.5L1.94 7.68L2 7.68L2.03 7.5ZM1.94 7.68L1.79 10.81L2.15 10.81L2 7.68ZM2.6 11.38L4.68 11.38L4.68 11.12L2.6 11.12ZM5.72 7.55L5.9 7.53L5.9 7.47L5.72 7.45ZM5.9 7.53L9.47 7.68L9.47 7.32L5.9 7.47ZM9.53 7.5L9.5 7.32L9.44 7.32L9.41 7.5ZM9.5 7.32L9.65 4.19L9.29 4.19L9.44 7.32ZM10.1 3.88L12.18 3.88L12.18 3.62L10.1 3.62ZM9.41 7.5L9.44 7.68L9.5 7.68L9.53 7.5ZM9.44 7.68L9.29 10.81L9.65 10.81L9.5 7.68ZM10.1 11.38L12.18 11.38L12.18 11.12L10.1 11.12Z" stroke="#aa571f" fill="#b96221" stroke-width="0.115" stroke-linejoin="round"/>
+<path d="M-8.28 -5L-8.28 -5.54L-9.28 -5.54L-9.28 -7.5M-13.03 -10.81L-13.03 -11.25L-12.4 -11.25M-13.03 -4.19L-13.03 -3.75L-12.4 -3.75M-5.53 -10.81L-5.53 -11.25L-4.9 -11.25M-5.53 -4.19L-5.53 -3.75L-4.9 -3.75M-8.28 5L-8.28 5.54L-9.28 5.54L-9.28 7.5M-13.03 4.19L-13.03 3.75L-12.4 3.75M-13.03 10.81L-13.03 11.25L-12.4 11.25M-5.53 4.19L-5.53 3.75L-4.9 3.75M-5.53 10.81L-5.53 11.25L-4.9 11.25M6.72 -5L6.72 -5.54L5.72 -5.54L5.72 -7.5M1.97 -10.81L1.97 -11.25L2.6 -11.25M1.97 -4.19L1.97 -3.75L2.6 -3.75M9.47 -10.81L9.47 -11.25L10.1 -11.25M9.47 -4.19L9.47 -3.75L10.1 -3.75M6.72 5L6.72 5.54L5.72 5.54L5.72 7.5M1.97 4.19L1.97 3.75L2.6 3.75M1.97 10.81L1.97 11.25L2.6 11.25M9.47 4.19L9.47 3.75L10.1 3.75M9.47 10.81L9.47 11.25L10.1 11.25" stroke="#aa571f" fill="none" stroke-width="0.475" stroke-linejoin="bevel"/>
+<path d="M-8.28 -5L-8.28 -5.54L-9.28 -5.54L-9.28 -7.5M-13.03 -10.81L-13.03 -11.25L-12.4 -11.25M-13.03 -4.19L-13.03 -3.75L-12.4 -3.75M-5.53 -10.81L-5.53 -11.25L-4.9 -11.25M-5.53 -4.19L-5.53 -3.75L-4.9 -3.75M-8.28 5L-8.28 5.54L-9.28 5.54L-9.28 7.5M-13.03 4.19L-13.03 3.75L-12.4 3.75M-13.03 10.81L-13.03 11.25L-12.4 11.25M-5.53 4.19L-5.53 3.75L-4.9 3.75M-5.53 10.81L-5.53 11.25L-4.9 11.25M6.72 -5L6.72 -5.54L5.72 -5.54L5.72 -7.5M1.97 -10.81L1.97 -11.25L2.6 -11.25M1.97 -4.19L1.97 -3.75L2.6 -3.75M9.47 -10.81L9.47 -11.25L10.1 -11.25M9.47 -4.19L9.47 -3.75L10.1 -3.75M6.72 5L6.72 5.54L5.72 5.54L5.72 7.5M1.97 4.19L1.97 3.75L2.6 3.75M1.97 10.81L1.97 11.25L2.6 11.25M9.47 4.19L9.47 3.75L10.1 3.75M9.47 10.81L9.47 11.25L10.1 11.25" stroke="#b96221" fill="none" stroke-width="0.36" stroke-linejoin="bevel"/>
+</g>
+</g>
+<text x="1090" y="822" font-size="36" font-weight="700" fill="#102b3c" letter-spacing="-.75">Microstrip feed</text>
+<text x="1090" y="875" font-size="26" font-weight="400" fill="#365163" >One input feeds 16 elements</text>
+<text x="1090" y="912" font-size="26" font-weight="400" fill="#365163" >through a power divider. Each</text>
+<text x="1090" y="949" font-size="26" font-weight="400" fill="#365163" >terminal trace is 0.26 mm wide.</text>
+<g transform="translate(52 31)">
+<path d="M0 27l20 -9 20 9 -20 9Z" stroke="#eff7fa" fill="#5c9ca2" stroke-width="2" />
+<path d="M0 18l20 -9 20 9 -20 9Z" stroke="#eff7fa" fill="#5c9ca2" stroke-width="2" />
+<path d="M0 9l20 -9 20 9 -20 9Z" stroke="#eff7fa" fill="#006e74" stroke-width="2" />
+</g>
+<text x="106" y="62" font-size="34" font-weight="700" fill="#102b3c" letter-spacing="-.6">UWB_Array_4x4.aedt</text>
+<text x="1546" y="61" font-size="30" font-weight="700" fill="#006f74" text-anchor="end" letter-spacing="-.3">Ansys HFSS</text>
+<path d="M53 92L1546 92" stroke="#afc9d2" stroke-width="1.7" fill="none" />
+<text x="1546" y="1052" font-size="24" font-weight="400" fill="#4b6477" text-anchor="end">Exploded PCB view. The feed layout is schematic and the connector is omitted.</text>
+</svg>

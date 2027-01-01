@@ -1,0 +1,10 @@
+# Ansys Electronics Desktop results and session files
+*.aedtresults/
+*.aedt.lock
+*.aedt.auto
+*.aedt.bak
+*.asol
+*.log
+
+# Keep local copies of the article out of the repository
+*.pdf
